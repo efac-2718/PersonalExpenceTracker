@@ -67,7 +67,6 @@ export default function ExpenseTrackerScreen() {
     setCategory('Food');
   };
 
-  // Handle Add or Update
   const handleSave = async () => {
     const parsedAmount = parseFloat(amount);
     if (!title.trim() || isNaN(parsedAmount) || parsedAmount <= 0) {
@@ -255,14 +254,14 @@ const styles = StyleSheet.create({
     backgroundColor: '#f5f5f5',
   },
   summaryCard: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#2a283d',
     padding: 16,
-    borderRadius: 8,
+    borderRadius: 12,
     marginBottom: 16,
   },
   summaryLabel: {
-    color: '#fff',
-    fontSize: 16,
+    color: '#afafaf',
+    fontSize: 12,
     marginBottom: 4,
   },
   summaryAmount: {
@@ -277,7 +276,7 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   formTitle: {
-    fontSize: 18,
+    fontSize: 14,
     fontWeight: 'bold',
     marginBottom: 12,
   },
@@ -300,10 +299,10 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   chipActive: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#2563eb',
   },
   chipText: {
-    color: '#000',
+    color: 'gray',
   },
   chipTextActive: {
     color: '#fff',
@@ -313,27 +312,38 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
   },
   addButton: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#2563eb',
     paddingVertical: 10,
     paddingHorizontal: 16,
-    borderRadius: 4,
+    borderRadius: 10,
+    width: '100%',
+    height: 50,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   updateButton: {
-    backgroundColor: '#2196F3',
+    backgroundColor: '#059669',
+    width: '70%',
+    
   },
   addButtonText: {
     color: '#fff',
     fontWeight: 'bold',
+    fontSize: 16,
   },
   cancelButton: {
-    backgroundColor: '#f44336',
+    backgroundColor: '#e0e0e0',
     paddingVertical: 10,
     paddingHorizontal: 16,
     borderRadius: 4,
+    marginHorizontal: 8,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
   cancelButtonText: {
-    color: '#fff',
+    color: '#616060',
     fontWeight: 'bold',
+    fontSize: 16,
   },
   searchInput: {
     borderWidth: 1,
@@ -353,10 +363,10 @@ const styles = StyleSheet.create({
     marginRight: 8,
   },
   filterChipActive: {
-    backgroundColor: '#4CAF50',
+    backgroundColor: '#2a283d',
   },
   filterChipText: {
-    color: '#000',
+    color: 'gray',
   },
   filterChipTextActive: {
     color: '#fff',
@@ -372,7 +382,8 @@ const styles = StyleSheet.create({
   },
   cardEditing: {
     borderWidth: 2,
-    borderColor: '#2196F3',
+    borderColor: '#059669',
+    backgroundColor: 'rgba(5, 150, 105, 0.08)',
   },
   cardTitle: {
     fontSize: 16,

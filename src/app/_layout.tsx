@@ -17,7 +17,11 @@ async function initializeDatabase(db: SQLiteDatabase) {
 export default function RootLayout() {
   return (
     <SQLiteProvider databaseName="expenses.db" onInit={initializeDatabase}>
-      <Stack />
+      <Stack
+        screenOptions={{
+          headerTitle: 'Expense Tracker'
+       }}
+      />
     </SQLiteProvider>
   );
 }
